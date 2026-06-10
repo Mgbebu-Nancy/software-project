@@ -1,0 +1,24 @@
+p{
+    color: yellowgreen;
+}
+
+
+/* 
+selector{
+    property: value;
+} */
+
+.software{
+    color: orange;
+}
+.spella{
+    color: brown;
+}
+
+.program{
+    color:red ;
+}
+
+#learning{
+    color: purple;
+}
